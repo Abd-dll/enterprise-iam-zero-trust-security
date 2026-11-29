@@ -1,0 +1,15 @@
+# Credentials, local config and unredacted evidence
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+.env
+.env.*
+*.secrets.json
+*.local.ps1
+Screenshots.zip
+Screenshots/
+private-evidence/
+*.zip
